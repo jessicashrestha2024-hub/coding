@@ -308,9 +308,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-#comment:
-# Microsoft Copilot was used to assist with refining validation logic,
-# improving error handling, and enhancing code readability.
-# All feature decisions, testing, and final implementation were completed by the student.
-#credit: 5/10
