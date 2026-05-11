@@ -212,8 +212,3 @@ if __name__ == "__main__":
     main()
 
 
-#Comment:
-# Portions of this code were developed with the assistance of Microsoft Copilot.
-# AI was used to help generate initial function structures and improve clarity.
-# All logic, debugging, testing, and final implementation were completed by the student.
-#Credit: 5/10
